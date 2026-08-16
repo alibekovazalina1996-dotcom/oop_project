@@ -1,0 +1,19 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.5, pytest-9.1.1, pluggy-1.6.0
+rootdir: C:\Users\alibe\oop_project
+configfile: pyproject.toml
+plugins: cov-7.1.0
+collected 5 items
+
+tests\test_classes.py .....                                              [100%]
+
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.14.5-final-0 _______________
+
+Name              Stmts   Miss  Cover
+-------------------------------------
+src\__init__.py       0      0   100%
+src\classes.py       63      8    87%
+-------------------------------------
+TOTAL                63      8    87%
+============================== 5 passed in 0.51s ==============================
